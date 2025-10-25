@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+
+# IntelliJ / Eclipse
+.idea/
+*.iml
+*.ipr
+*.iws
+bin/
+
+# Logs
+*.log
+
+# Minecraft run directories
+run/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
