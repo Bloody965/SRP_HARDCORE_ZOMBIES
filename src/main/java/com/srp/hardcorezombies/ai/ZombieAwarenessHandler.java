@@ -17,7 +17,7 @@ import net.minecraftforge.fml.common.Mod;
 
 import java.util.List;
 
-@Mod.EventBusSubscriber(modid = SRPHardcoreZombies.MOD_ID)
+@Mod.EventBusSubscriber(modid = SRPHardcoreZombies.MOD_ID, bus = Mod.EventBusSubscriber.Bus.FORGE)
 public class ZombieAwarenessHandler {
     @SubscribeEvent
     public static void onEntityJoin(EntityJoinLevelEvent event) {
